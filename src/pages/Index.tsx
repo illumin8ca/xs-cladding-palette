@@ -55,11 +55,14 @@ const Index = () => {
                 <CardContent className="p-6">
                    <div className="h-32 rounded mb-4 overflow-hidden">
                      <img 
-                       src={index < 3 ? [
+                       src={[
                          "/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png",
                          "/lovable-uploads/eccb47f4-6666-4f06-b9c4-2113843598ec.png",
+                         "/lovable-uploads/80a87b63-d34b-4cc1-a152-694773d4e2bc.png",
+                         "/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png",
+                         "/lovable-uploads/ea21a610-b6bb-47a5-9c14-9cd978932b6c.png",
                          "/lovable-uploads/80a87b63-d34b-4cc1-a152-694773d4e2bc.png"
-                       ][index] : "/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png"}
+                       ][index] || "/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png"}
                        alt={`${service} cladding example`}
                        className="w-full h-full object-cover"
                      />
