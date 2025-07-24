@@ -52,6 +52,11 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
+				metallic: {
+					DEFAULT: 'hsl(var(--metallic))',
+					light: 'hsl(var(--metallic-light))',
+					shine: 'hsl(var(--metallic-shine))'
+				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
