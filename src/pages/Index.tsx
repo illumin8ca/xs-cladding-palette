@@ -28,8 +28,12 @@ const Index = () => {
             Specialising in Colorbond, Zinc, Copper, and Aluminium Cladding installations. 
             Complete project teams from 2 to 15 professionals with full site and office management.
           </p>
-          <div className="bg-muted h-64 rounded-lg flex items-center justify-center mb-8">
-            <p className="text-muted-foreground">Your hero image here</p>
+          <div className="relative h-64 rounded-lg overflow-hidden mb-8">
+            <img 
+              src="/lovable-uploads/80a87b63-d34b-4cc1-a152-694773d4e2bc.png" 
+              alt="Modern commercial building with professional cladding installation"
+              className="w-full h-full object-cover"
+            />
           </div>
         </div>
       </section>
@@ -49,9 +53,17 @@ const Index = () => {
             ].map((service, index) => (
               <Card key={index} className="border-border">
                 <CardContent className="p-6">
-                  <div className="bg-accent h-32 rounded mb-4 flex items-center justify-center">
-                    <p className="text-muted-foreground text-sm">Service image</p>
-                  </div>
+                   <div className="h-32 rounded mb-4 overflow-hidden">
+                     <img 
+                       src={index < 3 ? [
+                         "/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png",
+                         "/lovable-uploads/10032541-4b05-4c40-8e9c-c58b05abf3f1.png", 
+                         "/lovable-uploads/80a87b63-d34b-4cc1-a152-694773d4e2bc.png"
+                       ][index] : "/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png"}
+                       alt={`${service} cladding example`}
+                       className="w-full h-full object-cover"
+                     />
+                   </div>
                   <h4 className="text-lg font-semibold text-foreground">{service}</h4>
                 </CardContent>
               </Card>
@@ -78,8 +90,12 @@ const Index = () => {
                 Get Quote
               </Button>
             </div>
-            <div className="bg-muted h-80 rounded-lg flex items-center justify-center">
-              <p className="text-muted-foreground">Team photo placeholder</p>
+            <div className="h-80 rounded-lg overflow-hidden">
+              <img 
+                src="/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png"
+                alt="Detailed view of professional cladding installation"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>
