@@ -57,7 +57,7 @@ const Index = () => {
                      <img 
                        src={index < 3 ? [
                          "/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png",
-                         "/lovable-uploads/10032541-4b05-4c40-8e9c-c58b05abf3f1.png", 
+                         "/lovable-uploads/eccb47f4-6666-4f06-b9c4-2113843598ec.png",
                          "/lovable-uploads/80a87b63-d34b-4cc1-a152-694773d4e2bc.png"
                        ][index] : "/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png"}
                        alt={`${service} cladding example`}
