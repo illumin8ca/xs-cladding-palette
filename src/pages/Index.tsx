@@ -61,7 +61,7 @@ const Index = () => {
                          "/lovable-uploads/80a87b63-d34b-4cc1-a152-694773d4e2bc.png",
                          "/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png",
                          "/lovable-uploads/ea21a610-b6bb-47a5-9c14-9cd978932b6c.png",
-                         "/lovable-uploads/80a87b63-d34b-4cc1-a152-694773d4e2bc.png"
+                         "/lovable-uploads/55c81099-9b31-4e3c-8e69-c9a459406476.png"
                        ][index] || "/lovable-uploads/e95c5c6b-7849-4872-bff6-5e6e6180f718.png"}
                        alt={`${service} cladding example`}
                        className="w-full h-full object-cover"
