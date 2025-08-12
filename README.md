@@ -1,24 +1,12 @@
-# Welcome to your Lovable project
+# XS Cladding PTY LTD
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/d699c7ad-2165-486c-b1eb-38d3a2c370ff
+**URL**: https://www.xscladding.com/
 
 ## How can I edit this code?
 
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/d699c7ad-2165-486c-b1eb-38d3a2c370ff) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Clone this repo and push changes using your preferred IDE. The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
 Follow these steps:
 
@@ -27,7 +15,7 @@ Follow these steps:
 git clone <YOUR_GIT_URL>
 
 # Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+cd xs-cladding-palette
 
 # Step 3: Install the necessary dependencies.
 npm i
@@ -62,12 +50,15 @@ This project is built with:
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/d699c7ad-2165-486c-b1eb-38d3a2c370ff) and click on Share -> Publish.
+Deploy to Cloudflare Pages:
 
-## Can I connect a custom domain to my Lovable project?
+1. Push to the `production` branch.
+2. Cloudflare Pages will build using:
+   - Build command: `npm run build`
+   - Output directory: `dist`
+3. Or use Wrangler CLI:
+   - `npx wrangler pages publish dist --project-name xscladding`
 
-Yes, you can!
+## Custom Domain
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Connect your custom domain via the Cloudflare Pages dashboard.
